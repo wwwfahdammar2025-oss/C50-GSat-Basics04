@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": ".NET Core Launch (console)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/C50-GSat-Basics04/bin/Debug/net10.0/C50-GSat-Basics04.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/C50-GSat-Basics04",
+            "console": "internalConsole",
+            "stopAtEntry": false
+        }
+    ]
+}
